@@ -10,4 +10,4 @@ que eu possa fazer um acompanhamento de como está o rendimento
 ***
 
 # VERSO
-1. Através de um sensor, será detectado quando a maquina parar e armazenar os dados para realizando relatórios para facilitar a verificação dos rendimentos
+1. Com algum tipo de relatório com que o sistema gere para mim
