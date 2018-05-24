@@ -10,5 +10,4 @@ que eu possa fazer um acompanhamento de como está o rendimento
 ***
 
 # VERSO
-## Eu como Desenvolvedor
-quero desenvolver um software para que controle e apresente as paradas de determinada maquina.
+1. Através de um sensor, será detectado quando a maquina parar e armazenar os dados para realizando relatórios para facilitar a verificação dos rendimentos
